@@ -1,0 +1,68 @@
+🎮 WINGO - COMPLETE GAMING APP
+
+3 SIMPLE STEPS - DONE!
+
+═══════════════════════════════════════════════════════════════════
+
+STEP 1: FOLDER SETUP
+─────────────────────────────────────────────────────────────────
+mkdir wingo
+cd wingo
+
+STEP 2: INSTALL + CREATE FILES
+─────────────────────────────────────────────────────────────────
+npm init -y
+npm install express cors jsonwebtoken bcryptjs
+
+mkdir public
+
+Copy these 2 files:
+  • server.js    → wingo/server.js
+  • index.html   → wingo/public/index.html
+
+STEP 3: RUN
+─────────────────────────────────────────────────────────────────
+node server.js
+
+Output:
+✅ SERVER RUNNING ON http://localhost:5000
+
+Open in browser:
+http://localhost:5000
+
+═══════════════════════════════════════════════════════════════════
+
+TEST ACCOUNTS:
+─────────────────────────────────────────────────────────────────
+Player: player@test.com / 123456 (Balance: $1000)
+Admin:  admin@test.com / 123456
+
+═══════════════════════════════════════════════════════════════════
+
+FEATURES:
+─────────────────────────────────────────────────────────────────
+✓ Login / Register
+✓ 6 Games
+✓ Wallet (Deposit/Play)
+✓ Admin Panel
+✓ User Management
+✓ Transaction History
+✓ Security (JWT + Password Hash)
+
+═══════════════════════════════════════════════════════════════════
+
+GAMES:
+─────────────────────────────────────────────────────────────────
+1. Lucky Draw ($10-$1000)
+2. Dice Game ($5-$500)
+3. Card Game ($20-$2000)
+4. Spin Wheel ($15-$750)
+5. Fortune Game ($8-$400)
+6. Treasure Hunt ($25-$1500)
+
+═══════════════════════════════════════════════════════════════════
+
+THAT'S IT! COMPLETE WORKING GAMING WEBSITE 🎉
+
+No more talks. Just copy-paste and run!
+
